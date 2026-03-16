@@ -4,3 +4,5 @@ public class{
       }
 }
 system.out.println("sequencing of commands matter")
+return 0;
+
