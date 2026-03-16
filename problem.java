@@ -3,3 +3,4 @@ public class{
       system.out.println("probelm occur");
       }
 }
+return 0;
