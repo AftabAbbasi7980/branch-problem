@@ -3,3 +3,4 @@ public class{
       system.out.println("probelm occur");
       }
 }
+system.out.println("sequencing of commands matter")
